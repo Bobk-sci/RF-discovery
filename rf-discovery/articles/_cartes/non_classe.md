@@ -1,6 +1,6 @@
 # non_classe
 
-253 articles.
+256 articles.
 
 ## apoptose_mitochondrie (1)
 
@@ -10,7 +10,7 @@
 
 - `2026` [[2026_42395102_value-of-dual-energy-computed-tomography-with-mate]] — Dong LW et al.
 
-## cancer (21)
+## cancer (22)
 
 - `2026` [[2026_41815122_construction-of-a-postoperative-disease-free-survi]] — Zhao W et al.
 - `2026` [[2026_41863573_increasing-the-production-of-l-asparaginase-from-b]] — Daifallah V, Jaafar AAK
@@ -28,6 +28,7 @@
 - `2026` [[2026_42983216_preoperative-prediction-of-lymph-node-metastasis-i]] — Chai HF et al.
 - `2026` [[2026_42996559_dual-energy-computed-tomography-as-an-alternative]] — Ming S et al.
 - `2026` [[2026_43026676_microwave-triggered-no-o-lt-sub-gt-2-lt-sub-gt-dua]] — Guo W et al.
+- `2026` [[2026_43100031_contrast-enhanced-dual-energy-ct-for-differentiati]] — Krishna S et al.
 - `2024` [[2024_39337813_a-breast-tumor-monitoring-vest-with-flexible-uwb-a]] — Dessai R et al.
 - `2022` [[2022_35271102_heterogeneous-skin-phantoms-for-experimental-valid]] — Boparai J, Popović M
 - `2021` [[2021_34541704_mobile-phone-use-and-time-trend-of-brain-cancer-in]] — Choi KH et al.
@@ -56,7 +57,7 @@
 - `2019` [[2019_31557952_about-the-accuracy-and-problems-of-consumer-device]] — Ameen MS et al.
 - `2007` [[2007_17548154_mobile-phone-talk-mode-signal-delays-eeg-determine]] — Hung CS et al.
 
-## general (111)
+## general (113)
 
 - `2026` [[2026_41599522_reversible-joining-technology-for-polyolefins-usin]] — Ciobanu RC et al.
 - `2026` [[2026_41746823_quantitative-dual-energy-ct-in-abdominal-imaging-t]] — García-Figueiras R et al.
@@ -106,6 +107,8 @@
 - `2026` [[2026_42967258_node-rads-outperforms-dual-energy-ct-derived-quant]] — Yao DX et al.
 - `2026` [[2026_42969276_photoelectric-dominant-imaging-in-dual-energy-ct-c]] — Romman M et al.
 - `2026` [[2026_43021811_optimized-dual-energy-ct-protocol-for-inferior-ven]] — Deng J et al.
+- `2026` [[2026_43088971_development-of-a-one-stop-bone-mineral-density-est]] — Zhao M et al.
+- `2026` [[2026_43097268_clinical-utility-of-dual-energy-ct-guided-gout-man]] — Jeong W et al.
 - `2026` [[2026_PPR1159388_microwave-radiation-as-an-alternative-for-controll]] — Nascimento DM et al.
 - `2026` [[2026_PPR1176506_diagnostic-value-of-dual-energy-ct-in-differential]] — Shi J et al.
 - `2026` [[2026_PPR1207915_a-system-for-energy-efficient-remote-health-monito]] — Guimarães MA, Macêdo RJdA

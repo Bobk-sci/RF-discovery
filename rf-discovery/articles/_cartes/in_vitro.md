@@ -1,6 +1,6 @@
 # in_vitro
 
-165 articles.
+166 articles.
 
 ## apoptose_mitochondrie (40)
 
@@ -194,9 +194,10 @@
 - `2014` [[2014_24105709_effects-of-combined-radiofrequency-radiation-expos]] — Kang KA et al.
 - `2012` [[2012_23724375_effects-of-radiofrequency-radiation-on-human-ferri]] — Fattahi-Asl J et al.
 
-## thermique (9)
+## thermique (10)
 
 - `2026` [[2026_42860714_comparative-analysis-of-the-biological-effects-on]] — van Oossanen R et al.
+- `2026` [[2026_42883644_impact-of-microwave-treatment-on-protein-and-starc]] — Uivarasan AM et al.
 - `2024` [[2024_38153906_dielectric-and-magnetic-composites-of-fe3o4-apns-f]] — Zhan YL et al.
 - `2023` [[2023_37144743_a-mechanistically-approached-review-upon-assorted]] — Askaripour K, Żak A
 - `2023` [[2023_37221363_effects-of-5g-modulated-3-5-ghz-radiofrequency-fie]] — Joushomme A et al.

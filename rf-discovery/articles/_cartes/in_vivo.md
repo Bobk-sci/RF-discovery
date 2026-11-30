@@ -1,6 +1,6 @@
 # in_vivo
 
-434 articles.
+436 articles.
 
 ## apoptose_mitochondrie (27)
 
@@ -67,10 +67,11 @@
 - `2009` [[2009_19603498_abnormality-of-synaptic-vesicular-associated-prote]] — Wang L et al.
 - `1977` [[1977_557906_detergent-toxicity-survey]] — Seabaugh VM et al.
 
-## eeg_sommeil (7)
+## eeg_sommeil (8)
 
 - `2026` [[2026_42621506_environmental-enrichment-reduces-displacements-and]] — Thomas M et al.
 - `2026` [[2026_43012736_effects-of-900-mhz-electromagnetic-field-exposure]] — Kaplan AA et al.
+- `2026` [[2026_43072182_time-dependent-alterations-of-the-heart-brain-axis]] — Wang H et al.
 - `2025` [[2025_39912376_impact-of-microwave-exposure-on-cynomolgus-monkeys]] — Ma L et al.
 - `2021` [[2021_33440456_effects-of-2600-mhz-radiofrequency-radiation-in-br]] — Delen K et al.
 - `2014` [[2014_24905635_does-exposure-to-a-radiofrequency-electromagnetic]] — Pelletier A et al.
@@ -361,7 +362,7 @@
 - `2016` [[2016_26775760_does-prolonged-radiofrequency-radiation-emitted-fr]] — Akdag MZ et al.
 - `2015` [[2015_26550159_the-radioprotective-effects-of-moringa-oleifera-ag]] — Bin-Meferij MM, El-Kott AF
 
-## stress_oxydatif (86)
+## stress_oxydatif (87)
 
 - `2026` [[2026_41729317_synergistic-mitigation-of-endotoxin-induced-liver]] — Turan B et al.
 - `2026` [[2026_41934922_the-neuroprotective-role-of-coenzyme-q10-against-e]] — Yilmaz H et al.
@@ -375,6 +376,7 @@
 - `2026` [[2026_42737802_pulsed-electromagnetic-field-exposure-attenuates-u]] — Byun KA et al.
 - `2026` [[2026_42947133_microwave-responsive-thermoelectric-microneedles-f]] — Zhang S et al.
 - `2026` [[2026_42980472_combined-radiofrequency-electromagnetic-and-pulsed]] — Elmas A et al.
+- `2026` [[2026_43090442_prolonged-exposure-to-2100-mhz-radiofrequency-elec]] — Uydu HA et al.
 - `2025` [[2025_40005355_radiofrequency-electromagnetic-and-pulsed-magnetic]] — Balci Ç et al.
 - `2025` [[2025_40084245_radiofrequency-electromagnetic-field-nhibits-hif-1]] — Ozden ES et al.
 - `2025` [[2025_40243492_the-impact-of-9-375-ghz-microwave-radiation-on-the]] — Wang X et al.

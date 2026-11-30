@@ -1,6 +1,6 @@
 # revue
 
-180 articles.
+182 articles.
 
 ## apoptose_mitochondrie (3)
 
@@ -58,7 +58,7 @@
 - `2021` [[2021_34180044_smart-devices-mobile-phone-in-patients-with-epilep]] — Asadi-Pooya AA et al.
 - `2021` [[2021_34497578_seizure-forecasting-using-a-novel-sub-scalp-ultra]] — Stirling RE et al.
 
-## general (42)
+## general (44)
 
 - `2026` [[2026_41600235_next-generation-biomedical-microwave-antennas-meta]] — Koutsoupidou M, Karanasiou IS
 - `2026` [[2026_41600329_low-cost-sensors-in-5g-rf-emf-exposure-monitoring]] — Rathebe PC, Kholopo M
@@ -76,6 +76,8 @@
 - `2026` [[2026_42730093_impacts-of-geomagnetic-and-man-made-electromagneti]] — Fadlou Allah T et al.
 - `2026` [[2026_42831153_correlation-of-the-diagnostic-accuracy-of-dual-ene]] — Adebayo D et al.
 - `2026` [[2026_42892596_hyperdense-renal-lesion-characterization-on-three]] — Majeed NF et al.
+- `2026` [[2026_43071113_proposed-quantitative-workflow-for-localization-an]] — Panta OB et al.
+- `2026` [[2026_43086523_dual-energy-ct-for-appendicular-fractures-a-system]] — Picasso R et al.
 - `2026` [[2026_PPR1173925_dect-diagnosis-of-gouty-tophi-with-normal-uric-aci]] — Ota K, Yabusaki S
 - `2026` [[2026_PPR1305059_autonomous-rescue-robots-for-post-disaster-search]] — Ahmad S
 - `2026` [[2026_PPR1345446_electrical-and-electromagnetic-field-exposure-as-a]] — Abduljalil Mohamed M

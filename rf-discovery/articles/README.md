@@ -1,6 +1,6 @@
 # Bibliothèque RF
 
-**1618 articles** rangés le 2026-11-23 (publications 1960–2026).
+**1627 articles** rangés le 2026-11-30 (publications 1960–2026).
 
 Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Portal : titre, résumé et métadonnées sont recopiés tels quels, jamais reformulés ni complétés. Le PMID/DOI de chaque fiche renvoie à la source (données PubMed / Europe PMC, NLM & EMBL-EBI).
 
@@ -8,18 +8,18 @@ Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Port
 
 | Modèle | Thème | Articles |
 | --- | --- | ---: |
-| non_classe | general | 111 |
+| non_classe | general | 113 |
 | dosimetrie_modelisation | dosimetrie_exposition | 92 |
-| in_vivo | stress_oxydatif | 86 |
+| in_vivo | stress_oxydatif | 87 |
 | in_vivo | neuro_comportement_cognition | 78 |
 | epidemiologie | general | 66 |
 | in_vivo | general | 57 |
 | epidemiologie | neurodeveloppement | 55 |
 | in_vivo | neurodeveloppement | 54 |
+| ingenierie_materiel | dosimetrie_exposition | 53 |
 | epidemiologie | neuro_comportement_cognition | 52 |
-| ingenierie_materiel | dosimetrie_exposition | 52 |
+| revue | general | 44 |
 | dosimetrie_modelisation | general | 43 |
-| revue | general | 42 |
 | in_vitro | apoptose_mitochondrie | 40 |
 | non_classe | neuro_comportement_cognition | 39 |
 | in_vivo | reproduction | 35 |
@@ -31,10 +31,10 @@ Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Port
 | non_classe | neurodeveloppement | 26 |
 | in_vivo | thermique | 25 |
 | in_vivo | genotoxicite_epigenetique | 23 |
+| non_classe | cancer | 22 |
 | revue | neuro_comportement_cognition | 22 |
 | dosimetrie_modelisation | thermique | 21 |
 | in_vitro | genotoxicite_epigenetique | 21 |
-| non_classe | cancer | 21 |
 | dosimetrie_modelisation | neurodeveloppement | 20 |
 | in_vitro | cancer | 20 |
 | in_vitro | general | 19 |
@@ -49,17 +49,17 @@ Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Port
 | in_vivo | neuroinflammation | 11 |
 | revue | thermique | 11 |
 | humain_experimental | general | 10 |
+| in_vitro | thermique | 10 |
 | non_classe | eeg_sommeil | 10 |
-| in_vitro | thermique | 9 |
 | in_vivo | barriere_hemato_encephalique | 9 |
 | in_vivo | dosimetrie_exposition | 9 |
 | revue | genotoxicite_epigenetique | 9 |
 | epidemiologie | dosimetrie_exposition | 8 |
 | in_vivo | cancer | 8 |
+| in_vivo | eeg_sommeil | 8 |
 | dosimetrie_modelisation | cancer | 7 |
 | epidemiologie | reproduction | 7 |
 | humain_experimental | neuro_comportement_cognition | 7 |
-| in_vivo | eeg_sommeil | 7 |
 | revue | dosimetrie_exposition | 7 |
 | in_vitro | reproduction | 6 |
 | non_classe | dosimetrie_exposition | 6 |

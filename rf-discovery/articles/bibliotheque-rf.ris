@@ -16575,6 +16575,46 @@ KW  - Radiofrequency Electromagnetic Field
 ER  - 
 
 TY  - JOUR
+AU  - Uivarasan AM
+AU  - Mihaly Cozmuta L
+AU  - Peter A
+AU  - Nicula C
+AU  - Szakács Z
+AU  - Alexa E
+AU  - Dossa S
+AU  - Muresan Pop M
+AU  - Magyari K
+AU  - Baia M
+AU  - Botiz I
+AU  - Tudoran LB
+AU  - Vosgan Z
+AU  - Mihalescu B
+AU  - Pintilii C
+AU  - Pop LM
+AU  - Babiciu A
+AU  - Tarau M
+AU  - Cosma A
+AU  - Marcus M
+AU  - Mihaly Cozmuta A
+TI  - Impact of Microwave Treatment on Protein and Starch Characteristics of Black Wheat and Whole Wheat (&lt;i&gt;T. aestivum&lt;/i&gt; L.) Flour.
+PY  - 2026
+SP  - 3537
+AB  - This study investigated the structural and functional responses of whole wheat flour (WWF) and black wheat flour (BWF) to microwave (MW) dielectric heating. MW exposure impaired gluten network stability in WWF, whereas BWF exhibited limited cohesive gluten formation, acting as an elasticity-attenuating component. FTIR and XRD analyses demonstrated significant increases in relative starch crystallinity after 220 s of MW exposure, due to Vh-type complexation. AFM confirmed pronounced increases in surface roughness (BWF: S<sub>a</sub> +39%, S<sub>q</sub> +41%; WWF: S<sub>a</sub> +42%, S<sub>q</sub> +30%). Protein secondary structure deconvolution confirmed thermal denaturation rather than beneficial ordering: native β-sheets decreased (WWF: 37.04% to 32.68%; BWF: 37.97% to 31.49%), while β-turns increased (WWF: 22.32% to 30.14%). Water contact angle measurements showed reduced surface hydrophobicity (-19.20% in WWF, -22.70% in BWF). Thiol-disulfide (-SH/-SS) determinations highlighted different molecular mechanisms: WWF underwent intensive disulfide cross-linking (+419.6%), whereas BWF preserved free thiols (+75.5%) due to protective phenolic-protein complexation. Granular thermal damage increased in vitro enzymatic amylolysis, significantly elevating the amount of rapidly digestible starch (RDS) and estimated glycemic index (eGI). Overall, MW processing preferentially remodeled protein networks in WWF while predominantly altering starch matrix morphology in BWF, providing key insights into the dielectric thermal processing of conventional and pigmented wheat flours.
+DO  - 10.3390/foods15193537
+UR  - https://pubmed.ncbi.nlm.nih.gov/42883644/
+AN  - 42883644
+KW  - modele:in_vitro
+KW  - theme:thermique
+KW  - Protein secondary structure
+KW  - Xrd Analysis
+KW  - Whole Wheat Flour
+KW  - Microwave Processing
+KW  - Starch Crystallinity
+KW  - Ftir Deconvolution
+KW  - Black Wheat Flour
+ER  - 
+
+TY  - JOUR
 AU  - Dasdag S
 AU  - Akdag MZ
 AU  - Ulukaya E
@@ -18066,6 +18106,28 @@ KW  - Electron microscopy
 KW  - Oxidative stress
 KW  - Radiofrequency
 KW  - stereology
+ER  - 
+
+TY  - JOUR
+AU  - Wang H
+AU  - Zhang C
+AU  - Deng W
+AU  - Zhang J
+AU  - Cao J
+TI  - Time-dependent alterations of the heart-brain axis in rats following a single microwave exposure.
+PY  - 2026
+SP  - 121096
+AB  - This study aimed to investigate the time-dependent changes and possible mechanisms of the heart-brain axis in rats following S-band microwave exposure. A single microwave exposure model was established using 8-week-old male Wistar rats (2.856 GHz, 50 mW/cm², 30 min). At Days 1, 3, and 7 post-exposure, we evaluated electrocardiogram, heart rate variability, and electroencephalogram activities, alongside serum biochemical and enzyme-linked immunosorbent assay indicators. Integrated transcriptomic and proteomic analyses of the hippocampus and myocardium, combined with real-time quantitative PCR, were utilized to validate key molecular changes. The results showed that following a single exposure, the function of the rat heart-brain axis changed in a time-dependent but outcome-specific manner: neuroendocrine, autonomic, and electroencephalographic alterations were most evident on Day 1, most circulating cardiac and brain injury markers were highest on Day 3, and lactate dehydrogenase increased only on Day 7. These changes were primarily characterized by imbalanced autonomic nervous function and heart rate variability, abnormal electrocardiogram and electroencephalogram activities, and elevated injury-related markers. Integrated multi-omics analysis revealed significant molecular remodeling in both tissues on Day 3. Myocardial differential molecules were primarily enriched in cytochrome P450-mediated metabolism and detoxification pathways, with representative molecules including Adh6 and Cyp4f5. Hippocampal differential molecules mainly involved neuroactive ligand-receptor interactions, neural signal transduction, and synaptic regulation pathways, with representative molecules including Adra2b and Chrna3. These findings suggest that a S-band microwave exposure induces heart-brain axis autonomic regulatory imbalance, electrophysiological abnormalities, and synchronized changes in central neural signaling and peripheral metabolic detoxification. These results provide an experimental basis for risk assessment and protective strategies against high-power microwaves.
+DO  - 10.1016/j.ecoenv.2026.121096
+UR  - https://pubmed.ncbi.nlm.nih.gov/43072182/
+AN  - 43072182
+KW  - modele:in_vivo
+KW  - theme:eeg_sommeil
+KW  - heart rate variability
+KW  - Autonomic Dysfunction
+KW  - Transcriptomics And Proteomics
+KW  - Heart-brain Axis Injury
+KW  - S-band Microwave Radiation
 ER  - 
 
 TY  - JOUR
@@ -26893,6 +26955,34 @@ KW  - Pulsed Magnetic Field
 ER  - 
 
 TY  - JOUR
+AU  - Uydu HA
+AU  - Özturk K
+AU  - Mercantepe T
+AU  - Akyildiz K
+AU  - Dizman F
+AU  - Tumkaya L
+AU  - Yilmaz A
+AU  - Kariptaş E
+TI  - Prolonged Exposure to 2100 MHz Radiofrequency Electromagnetic Fields Induces Oxidative Stress, Apoptosis, and Testicular Injury in Adult Rats.
+PY  - 2026
+SP  - 906
+AB  - <b>Background</b>: This study investigated the effects of prolonged exposure to a 2100 MHz electromagnetic field (EMF) on oxidative stress, histopathological alterations, apoptosis, and hormonal changes in rat testes. <b>Methods</b>: Twenty-four adult male Sprague Dawley rats were randomly assigned to three groups (<i>n</i> = 8): control, EMF-6 h (6 h/day), and EMF-12 h (12 h/day). Animals were exposed for 60 consecutive days, followed by a 30-day post-exposure period without further EMF exposure. On day 90, corresponding to 30 days after the cessation of exposure, testicular tissue and blood samples were collected for biochemical, histopathological, and immunohistochemical analyses. <b>Results</b>: Testicular TBARS levels were significantly increased in both RF-EMF-exposed groups, whereas total thiol levels were significantly elevated only in the 12-h exposure group compared with both the control and 6-h exposure groups. Serum testosterone levels were significantly elevated in the EMF-12 h group. Histopathological examination revealed reduced Johnsen scores and increased caspase-3 immunoreactivity, indicating impaired spermatogenesis and enhanced apoptosis. <b>Conclusions</b>: These findings suggest that prolonged exposure to 2100 MHz EMF is associated with oxidative stress and testicular injury detectable 30 days after exposure cessation. However, a duration-dependent increase in TBARS levels could not be established, and the single post-exposure sampling time point precludes conclusions regarding the onset, persistence, or recovery of these alterations.
+DO  - 10.3390/metabo16110906
+UR  - https://pubmed.ncbi.nlm.nih.gov/43090442/
+AN  - 43090442
+KW  - modele:in_vivo
+KW  - theme:stress_oxydatif
+KW  - theme:apoptose_mitochondrie
+KW  - theme:reproduction
+KW  - Apoptosis
+KW  - Spermatogenesis
+KW  - Oxidative stress
+KW  - Electromagnetic field
+KW  - Testicular Tissue
+KW  - 2100 Mhz
+ER  - 
+
+TY  - JOUR
 AU  - Ortner MJ
 AU  - Galvin MJ
 TI  - The effect of 2450 MHz microwave radiation on histamine secretion by rat peritoneal mast cells.
@@ -28685,6 +28775,30 @@ KW  - theme:neuro_comportement_cognition
 ER  - 
 
 TY  - JOUR
+AU  - Nehra RK
+AU  - Dureja A
+AU  - Bhuria V
+AU  - Yadav G
+AU  - Yegon P
+TI  - Compact Size CP Broadband Implantable Antenna Using Rectangular Slots.
+PY  - 2026
+SP  - e9590765
+AB  - For biomedical biotelemetry applications, a compact circularly polarized implantable antenna operating in the 2.45 GHz ISM band is proposed. Unlike many recently reported implantable antennas that employ shorting pins, defected ground structures, multilayer configurations, metamaterial loading, or other complex mini-component arrangements to achieve miniaturization and circular polarization, the proposed antenna realizes these functionalities using only strategically etched rectangular slots on a single-layer radiating patch. This straightforward topology maintains ease of manufacture and integration for implantable medical devices while simultaneously achieving significant size reduction, circular polarization, wide impedance bandwidth, and low power-safe operation. The antenna takes up a small space of 5 × 5 × 0.5 mm<sup>3</sup>, or 0.408 λ0 × 0.408 λ0 × 0.0408 λ0 at 2.45 GHz. Rectangular slots cause the square patch's resonance frequency to drop from 5.74 GHz to 2.45 GHz, which results in a 57.3% reduction in size. The suggested antenna attains a 3 dB axial ratio bandwidth of 7.3% (2.32-2.49 GHz) and an impedance bandwidth of 17.3% (2.25-2.64 GHz). To comprehend the behavior of the antenna and maximize its performance, extensive parametric experiments based on the axial ratio and reflection coefficient are carried out. When normalized to a feasible implant transmit power of -16 dBm, the peak SAR observed under 1 W excitation is 985.9 W/kg; this is well below recognized safety limits, at 0.0247 W/kg. For experimental validation, the implant environment is replicated using minced pork tissue, and the simulated and measured reflection coefficients accord well. Because of its favorable combination of small size, circular polarization, bandwidth, and safety performance, the proposed antenna is a feasible choice for implantable biomedical telemetry systems.
+DO  - 10.1155/tswj/9590765
+UR  - https://pubmed.ncbi.nlm.nih.gov/43094094/
+AN  - 43094094
+KW  - modele:ingenierie_materiel
+KW  - theme:dosimetrie_exposition
+KW  - modele:dosimetrie_modelisation
+KW  - theme:neuro_comportement_cognition
+KW  - Specific Absorption Rate
+KW  - Circular Polarization
+KW  - Impedance Bandwidth
+KW  - Axial Ratio Bandwidth
+KW  - Rectangular Slots
+ER  - 
+
+TY  - JOUR
 AU  - Gupta A
 AU  - Kumar V
 AU  - Bansal S
@@ -29771,6 +29885,27 @@ KW  - Treatment Resistance
 KW  - Immunogenic Cell Death
 KW  - Microwave Thermotherapy
 KW  - Dual Gas
+ER  - 
+
+TY  - JOUR
+AU  - Krishna S
+AU  - Bhalla AS
+AU  - Manchanda S
+AU  - Thakar A
+AU  - Kakkar A
+TI  - Contrast-Enhanced Dual-Energy CT for Differentiating Paragangliomas From Other Neck Masses: A Quantitative Diagnostic Approach.
+PY  - 2026
+AB  - <h4>Background and purpose</h4>To assess the diagnostic utility of contrast-enhanced dual-energy CT (DECT) in differentiating paragangliomas from other neck masses by evaluating the diagnostic performance of individual quantitative spectral parameters.<h4>Materials and methods</h4>In this institutional ethics committee-approved ambispective study, 62 patients with suspected neck masses were included, yielding 70 lesions. All lesions underwent contrast-enhanced DECT. Quantitative analysis included iodine, calcium, hydroxyapatite, and uric acid concentrations, lesion attenuation, and lesion location. The reference standard was histopathology or DOTANOC PET/CT findings, depending on clinical feasibility. The diagnostic performance of individual quantitative DECT parameters was assessed separately using receiver operating characteristic (ROC) curve analysis.<h4>Results</h4>Paragangliomas showed significantly higher iodine and hydroxyapatite concentrations but lower mean contrast-enhanced attenuation than nonparaganglioma neck masses (p ≤ 0.001). An iodine concentration threshold ≥ 3.9 mg/mL achieved 93% sensitivity and 76% specificity, while a uric acid concentration threshold ≤ 928 mg/cm<sup>3</sup> achieved 96% specificity. ROC-derived thresholds were identified and evaluated separately for the individual quantitative DECT parameters.<h4>Conclusion</h4>Contrast-enhanced DECT demonstrated promising diagnostic performance for differentiating paragangliomas from the heterogeneous group of nonparaganglioma neck masses included in this study, with iodine concentration showing the strongest individual discriminatory performance. These individual quantitative DECT parameters may aid preoperative lesion characterization; however, further validation in larger independent cohorts is required.
+DO  - 10.1002/hed.70555
+UR  - https://pubmed.ncbi.nlm.nih.gov/43100031/
+AN  - 43100031
+KW  - modele:non_classe
+KW  - theme:cancer
+KW  - Schwannoma
+KW  - Paraganglioma
+KW  - Iodine Concentration
+KW  - Neck Tumors
+KW  - Dual‐Energy Ct
 ER  - 
 
 TY  - JOUR
@@ -32453,6 +32588,46 @@ KW  - Dual-energy Ct
 KW  - Iodinated Contrast Medium
 KW  - Virtual Monoenergetic Imaging
 KW  - Adaptive Statistical Iterative Reconstruction-v
+ER  - 
+
+TY  - JOUR
+AU  - Zhao M
+AU  - Ren H
+AU  - Liu Y
+AU  - Hu X
+TI  - Development of a One-Stop Bone Mineral Density Estimation Model Based on Dual-Energy CT with Quantitative Computed Tomography as the Reference Standard.
+PY  - 2026
+SP  - 3890
+AB  - <b>Background:</b> This study intended to explore potential diagnostic criteria for bone status evaluation using a dual-energy computed tomography (DECT) material decomposition technique through comparison with quantitative computed tomography (QCT). <b>Methods:</b> In total, 355 patients who underwent abdominal unenhanced and contrast-enhanced (arterial-, venous- and delayed-phase) DECT were randomly divided into training group A with 255 cases and validation group B with 100 cases (sex was coded as 1 for male and 2 for female). Group A was further divided into four groups, a, b, c, d, according to age (<30 years, 30-49 years, 50-69 years, ≥70 years). QCT standard scanning and reconstruction parameters were adopted for the unenhanced phase, while spectral imaging mode was applied for all enhanced phases. The hydroxyapatite (iodine) density (D<sub>HAP (iodine)</sub>) in the trabecular bone of L1-L3 vertebral bodies was measured and averaged, alongside QCT-derived bone mineral density (BMD). Spearman's correlation test was used to analyze the relationship between DECT and QCT BMD measurements. D<sub>HAP (iodine)</sub> of osteoporosis, osteopenia and normal vertebral bodies were compared by one-way ANOVA. ROC curves were constructed to determine the optimal diagnostic thresholds of D<sub>HAP (iodine)</sub> for differentiating the three bone status categories. The correlated fitting curves between D<sub>HAP (iodine)</sub> and two variables (age and sex) were established separately for each subgroup in group A. The regression formula from group A was used to estimate BMD in group B. The differences between measured and formula-calculated BMD in group B were assessed. <b>Results:</b> D<sub>HAP (iodine)</sub> of L1-L3 vertebral bodies showed no significant differences across the three contrast-enhanced CT phases (all <i>p</i> > 0.05). In group A, D<sub>HAP (iodine)</sub> was positively related to QCT BMD (<i>r</i> = 0.968, <i>p</i> < 0.001). The differences in D<sub>HAP (iodine)</sub> among different age groups were statistically significant (<i>p</i> < 0.001) with no correlation to age in group a (<i>p</i> > 0.05), but negative correlations with age in groups b, c and d (<i>r</i> = -0.399, -0.489, -0.397, all <i>p</i> < 0.05). No significant sex-related correlation was identified in groups a, b and d (all <i>p</i> > 0.05), while a negative correlation with sex was present in group c (<i>r</i> = -0.233, <i>p</i> < 0.05). For patients aged 30 years and above, D<sub>HAP (iodine)</sub> showed a strong overall inverse correlation with age (<i>r</i> = -0.731, <i>p</i> < 0.001), with no significant correlation between D<sub>HAP (iodine)</sub> and sex (<i>p</i> > 0.05): D<sub>HAP (iodine)</sub> = -1.053 * age + 755.517 (2 mg/cm<sup>3</sup>). There were significant differences in D<sub>HAP (iodine)</sub> among osteoporosis, osteopenia and normal groups (<i>p</i> < 0.001). For the diagnosis of osteopenia using the threshold D<sub>HAP (iodine)</sub> ≤ 694.89 (2 mg/cm<sup>3</sup>), the area under the ROC curve, sensitivity and specificity were calculated as 0.990, 93.50% and 96.60%. The corresponding values for identifying osteoporosis were 0.962, 90.30%, 90.90% and with D<sub>HAP (iodine)</sub> ≤ 677.93 (2 mg/cm<sup>3</sup>), respectively. In group B, formula-calculated BMD showed high agreement with measured BMD. <b>Conclusions:</b> The one-stop DECT-based estimation model for vertebral BMD quantification shows technical feasibility and promising diagnostic accuracy.
+DO  - 10.3390/diagnostics16223890
+UR  - https://pubmed.ncbi.nlm.nih.gov/43088971/
+AN  - 43088971
+KW  - modele:non_classe
+KW  - theme:general
+KW  - bone mineral density
+KW  - Dual-energy Ct
+KW  - Quantitative Ct
+KW  - Material Decomposition Technique
+ER  - 
+
+TY  - JOUR
+AU  - Jeong W
+AU  - Kim J
+AU  - Smith FG
+AU  - Sharma-Oates A
+TI  - Clinical utility of dual-energy CT-guided gout management: a single-centre retrospective before-and-after study.
+PY  - 2026
+AB  - <h4>Background</h4>Dual-energy CT (DECT) can visualize monosodium urate (MSU) deposition, but evidence is limited regarding potential clinical benefits of DECT beyond diagnosis in gout.<h4>Objectives</h4>To evaluate potential clinical benefits of performing DECT beyond diagnosis in patients with gout.<h4>Methods</h4>We conducted a retrospective pre-/post-implementation study at the rheumatology outpatient clinic of Jeju National University Hospital, Jeju, Republic of Korea (May 2016-April 2020). DECT was introduced in May 2018. Among patients who underwent DECT, DECT positivity and disease-duration discrimination were assessed using ROC/AUC and cutoffs were explored. For prognostic comparisons, analyses were restricted to patients without clinically apparent subcutaneous tophi at baseline and compared the DECT-performed group with the no-DECT group using stabilized inverse probability of treatment weighting (IPTW).<h4>Results</h4>A total of 722 patients were included (no-DECT n = 506; DECT performed n = 216). Among DECT-performed patients, 110/216 were DECT-positive (50.9%). Disease duration showed limited discrimination for DECT positivity (AUC 0.626). In prognosis analyses (n = 645), IPTW-weighted flare outcomes were similar between groups (any flare: OR 1.26, 95% CI 0.87-1.83; flare count: IRR 1.37, 95% CI 0.94-2.01), and change in serum urate did not differ (β 0.01 mg/dL, 95% CI - 0.32 to 0.34). Renal outcomes favored the DECT-performed group (ΔeGFR β 2.39 mL/min/1.73m2, 95% CI 0.27-4.51; eGFR decline ≥ 10: OR 0.55, 95% CI 0.31-0.95; CKD stage worsening: OR 0.52, 95% CI 0.30-0.90).<h4>Conclusions</h4>Clinically occult MSU deposition was detected by DECT in approximately half of scanned patients, and disease duration alone had limited utility for identifying DECT-positive patients. In weighted analyses among patients without clinically apparent subcutaneous tophi, DECT performance was not associated with flare outcomes or serum urate change but was associated with more favorable renal outcomes. Key Points • Dual-energy CT (DECT) detected clinically occult monosodium urate deposition in approximately half of scanned gout patients (50.9%). • In IPTW-weighted analyses among patients without clinically apparent subcutaneous tophi, DECT performance was not associated with 1-year flare outcomes or serum urate change. • DECT performance was associated with more favorable 1-year renal outcomes, including greater ΔeGFR and lower risks of eGFR decline and CKD stage worsening.
+DO  - 10.1007/s10067-026-08556-3
+UR  - https://pubmed.ncbi.nlm.nih.gov/43097268/
+AN  - 43097268
+KW  - modele:non_classe
+KW  - theme:general
+KW  - Gout
+KW  - Clinical Utility
+KW  - Dual-energy Computed Tomography
+KW  - Tophus
+KW  - Monosodium Urate Crystal Deposition
 ER  - 
 
 TY  - JOUR
@@ -36741,6 +36916,52 @@ KW  - Dual Energy
 KW  - Iodine Quantification
 KW  - Papillary Renal Cell Cancer
 KW  - Hemorrhagic Renal Cyst
+ER  - 
+
+TY  - JOUR
+AU  - Panta OB
+AU  - Rigiroli F
+AU  - Tamang O
+AU  - Sharma S
+AU  - Brook A
+AU  - Chang YM
+AU  - Brook OR
+TI  - Proposed quantitative workflow for localization and characterization of parathyroid adenoma using dual-energy 4D CT.
+PY  - 2026
+AB  - <h4>Objectives</h4>To construct an imaging workflow using 4D DECT for the localization and characterization of parathyroid adenomas.<h4>Materials and methods</h4>This IRB-approved, HIPAA-compliant retrospective study included patients who underwent DECT of the neck between June 1, 2023, and May 30, 2024, with pathology-confirmed parathyroid adenomas. A research fellow with 12 years of clinical radiology experience obtained attenuation of parathyroid adenoma, thyroid, lymph node on non-contrast, virtual non-contrast, 70 keV and 55 keV dual-energy CT, and iodine maps for arterial and venous phases. Two additional clinical fellows repeated the measurements to evaluate the interobserver variability. Conspicuity of the lesion was calculated by contrast-to-noise ratio of the parathyroid relative to the thyroid gland. Statistical analysis employed the Friedman test, Mann-Whitney U tests, one-way ANOVA, and ROC curves.<h4>Results</h4>The study included 40 patients (31 females; mean age 57.7 ± 13.4 years) with 55 confirmed parathyroid adenomas. The highest contrast-to-noise ratio was seen in arterial-phase iodine concentration (5.7; IQR: 3.5-9.6). Non-contrast (AUC: 0.91), using cutoff value < 54 HU, achieved 81.8 (71.8-91.8)% sensitivity and 95 (88.6-100)% specificity for differentiation of parathyroid from thyroid, and 55 keV arterial (AUC: 0.97), using cutoff value of > 150 HU on 55 keV arterial phase achieved 94.5 (88.4-100) % sensitivity and 90 (80.8-99.2) % specificity for differentiation of parathyroid from lymph node. Combining cutoff values and within-patient pairwise comparison between the lesion, thyroid, and lymph node increased sensitivity to 98% for the characterization of parathyroid adenoma.<h4>Conclusion</h4>Workflow strategy using a combination of cutoff and within-patient pairwise analysis on non-contrast, 55 keV arterial and venous-phase DECT achieved high sensitivity for detection and characterization of parathyroid adenoma.<h4>Key points</h4>Question What is a systematic imaging approach for image review and measurement for identification and characterization of parathyroid adenoma on multiphasic dual-energy CT? Findings A systematic workflow combining arterial-phase iodine mapping, non-contrast, 55 keV arterial threshold cutoffs, and within-patient pairwise analysis achieved 98.2% sensitivity for parathyroid adenoma. Clinical relevance The proposed quantitative workflow for the identification and characterization of parathyroid adenoma in multiphasic dual-energy CT may enhance preoperative localization of suspected parathyroid adenomas. Its effects on surgical approach, procedure time, cost, and morbidity require prospective evaluation.
+DO  - 10.1007/s00330-026-13064-8
+UR  - https://pubmed.ncbi.nlm.nih.gov/43071113/
+AN  - 43071113
+KW  - modele:revue
+KW  - theme:general
+KW  - Parathyroid adenoma
+KW  - Dual-energy Ct
+KW  - Imaging Workflow
+KW  - Iodine Map Image
+ER  - 
+
+TY  - JOUR
+AU  - Picasso R
+AU  - Susi ME
+AU  - Zaottini F
+AU  - Pistoia F
+AU  - Macciò M
+AU  - Marcenaro G
+AU  - Tagliafico A
+AU  - Martinoli C
+TI  - Dual-energy CT for appendicular fractures: a systematic review and meta-analysis vs conventional CT.
+PY  - 2026
+AB  - <h4>Objectives</h4>Computed tomography (CT) performs well in appendicular fracture detection, yet false-negative and false-positive results remain possible. This meta-analysis compares the performance of dual-energy computed tomography (DECT) and CT in diagnosing appendicular fractures.<h4>Materials and methods</h4>Included studies compared DECT and CT for appendicular fractures, with magnetic resonance or follow-up as reference. Two reviewers performed data extraction and assessed risk of bias. Pooled sensitivity and specificity were estimated using binomial generalized linear mixed models, while subgroup analyses investigated technical and reader-related heterogeneity.<h4>Results</h4>Seven studies including 444 patients were analyzed. Pooled sensitivity was 93.5% (95% CI: 85.5-97.2) for DECT and 89.3% (95% CI: 80.2-94.5) for CT, while pooled specificity was 93.7% (95% CI: 79.8-98.2) and 94.6% (95% CI: 86.2-98.0). No statistically significant differences were found between DECT and CT in either sensitivity (p = 0.075) or specificity (p = 0.639). After excluding fast kV switching systems, DECT sensitivity and specificity increased to 96.5% (95% CI: 90.6-98.7%) and 96.0% (95% CI: 69.6-99.6%). In stress and non-displaced fractures, DECT sensitivity was 93.7% (95% CI: 89.2-95.4) and 93.5% (95% CI: 88.1-97.8), compared to 88.3% (95% CI: 82.8-92.6) and 87.7% of CT (95% CI: 80.2-92.5) CONCLUSION: DECT and CT demonstrated excellent accuracy for appendicular fractures, with overlapping confidence intervals for both pooled sensitivity and specificity. Exploratory subgroup analyses suggested numerically higher sensitivity for dual-source and dual-layer systems and in stress and non-displaced fractures.<h4>Key points</h4>Question Does DECT provide superior diagnostic accuracy compared to conventional CT in detecting appendicular fractures across different anatomical sites? Findings DECT showed higher sensitivity than CT for appendicular fractures, with performance improving when excluding fast kV switching systems and demonstrating the greatest advantage in stress and in non-displaced fractures. Clinical relevance DECT offers potential diagnostic advantages compared to convention CT in the evaluation of specific subgroups of patients with appendicular fractures.
+DO  - 10.1007/s00330-026-13110-5
+UR  - https://pubmed.ncbi.nlm.nih.gov/43086523/
+AN  - 43086523
+KW  - modele:revue
+KW  - theme:general
+KW  - Diagnostic Accuracy
+KW  - Dual-energy Ct
+KW  - Musculoskeletal Imaging
+KW  - Conventional Ct
+KW  - Appendicular Fractures
 ER  - 
 
 TY  - JOUR

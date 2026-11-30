@@ -1,13 +1,13 @@
 # ingenierie_materiel
 
-77 articles.
+78 articles.
 
 ## cancer (2)
 
 - `2026` [[2026_42144411_a-miniature-bio-inspired-antenna-for-sub-6-ghz-con]] — Nahar T et al.
 - `2024` [[2024_39409350_design-and-implementation-of-an-ultra-wideband-wat]] — Tan F, Wang H
 
-## dosimetrie_exposition (52)
+## dosimetrie_exposition (53)
 
 - `2026` [[2026_41533703_mobile-phone-mimo-antenna-array-miniaturization-ba]] — Hou WQ et al.
 - `2026` [[2026_41593293_electronically-switchable-dual-band-capsule-antenn]] — Gogosh N et al.
@@ -24,6 +24,7 @@
 - `2026` [[2026_42591782_electroactive-pvdf-based-composite-thin-films-inco]] — Douhi S et al.
 - `2026` [[2026_42740425_an-ultra-miniaturized-dual-band-circularly-polariz]] — A Chandran A et al.
 - `2026` [[2026_42924129_metamaterial-inspired-dual-band-flexible-textile-a]] — Douhi S et al.
+- `2026` [[2026_43094094_compact-size-cp-broadband-implantable-antenna-usin]] — Nehra RK et al.
 - `2025` [[2025_39747224_compact-wearable-microstrip-antenna-design-using-h]] — Tiwari A et al.
 - `2025` [[2025_39934238_a-pocket-integrated-miniature-dual-band-and-high-g]] — Sharma D et al.
 - `2025` [[2025_40195383_sar-evaluation-of-mimo-antennas-with-a-wide-tunabl]] — Gu Y et al.
