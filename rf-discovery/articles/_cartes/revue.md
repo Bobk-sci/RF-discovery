@@ -1,6 +1,6 @@
 # revue
 
-182 articles.
+183 articles.
 
 ## apoptose_mitochondrie (3)
 
@@ -212,13 +212,14 @@
 - `2016` [[2016_26151230_oxidative-mechanisms-of-biological-activity-of-low]] — Yakymenko I et al.
 - `2016` [[2016_26371078_the-link-between-radiofrequencies-emitted-from-wir]] — Dasdag S, Akdag MZ
 
-## thermique (11)
+## thermique (12)
 
 - `2026` [[2026_41445170_radio-frequency-exposure-in-military-contexts-a-na]] — Risling M, Günther M
 - `2026` [[2026_42122726_use-of-microwave-technology-for-agro-based-polymer]] — Cheng HN et al.
 - `2026` [[2026_42530729_metamaterial-assisted-miniaturized-antennas-for-ta]] — Zuo J et al.
 - `2026` [[2026_42797853_can-non-thermal-microwave-irradiation-inactivate-v]] — Galati G, Pavan G
 - `2026` [[2026_43040920_a-biophysical-perspective-on-microwave-induced-neu]] — Chen E et al.
+- `2026` [[2026_43135677_the-thermal-dose-axis-a-hypothesis-generating-pers]] — Shi R
 - `2025` [[2025_40339686_electromagnetic-fields-from-mobile-phones-a-risk-f]] — Seewooruttun C et al.
 - `2025` [[2025_40400318_microwave-power-sources-for-industrial-scientific]] — Cripps S
 - `2025` [[2025_40662412_impact-of-radiofrequency-electromagnetic-fields-on]] — Michelant L, Selmaoui B

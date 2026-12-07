@@ -3302,6 +3302,26 @@ KW  - Smartphone‐Based Measurements
 ER  - 
 
 TY  - JOUR
+AU  - Jongcharoenkamol J
+AU  - Khamto N
+AU  - Khaonuam M
+AU  - Sukkhaphap M
+AU  - Changtor P
+AU  - Chiampanichayakul S
+AU  - Buddhachat K
+AU  - Kerdphon S
+TI  - Structure-Activity Relationship and Molecular Docking Analysis of Flavonoid Analogues Prepared via Divergent Synthesis for Anti-Inflammatory Activity.
+PY  - 2026
+SP  - 74373-74383
+AB  - Flavonoids are heterocyclic compounds that possess significant pharmacological properties, particularly anti-inflammatory activities. However, the development of eco-friendly synthetic methods for these compounds and the systematic study of their structure-activity relationships (SAR) remain essential areas of focus in medicinal chemistry. Thus, a highly efficient, green divergence synthesis was developed for the selective preparation of flavanones and flavones under microwave irradiation using DI water as an environmentally friendly solvent. A library of flavonoids was evaluated for anti-inflammatory activities by measuring the inflammatory gene expressions (<i>i</i>NOS, IL-1β, TNF-α, and COX-2) in lipopolysaccharide (LPS)-stimulated RAW 264 macrophage cells using real-time quantitative polymerase chain reaction (RT-qPCR). Structure-activity relationship (SAR) investigations identified that a methyl group at the C-7 position (para position with the carbonyl group on ring A of the flavonoid) and at the C-4' position on ring B, combined with a double bond on ring C, significantly enhanced anti-inflammatory activity. The optimized flavone <b>4b</b> exhibited strong anti-inflammatory properties, effectively blocking iNOS (30.29%), IL-1β (13.18%), TNF-α (15.01%), and COX-2 (13.20%) mRNA expression to similar or better levels than the commercial dexamethasone drug and baicalein positive control. An <i>in silico</i> study was conducted to explain the interaction between the binding site and the developed compounds, as well as the structure-activity relationship (SAR) of the flavonoid moiety.
+DO  - 10.1021/acsomega.6c09832
+UR  - https://pubmed.ncbi.nlm.nih.gov/43135697/
+AN  - 43135697
+KW  - modele:dosimetrie_modelisation
+KW  - theme:general
+ER  - 
+
+TY  - JOUR
 AU  - Boyd SK
 AU  - Lackner NA
 AU  - Liphardt A
@@ -16329,6 +16349,23 @@ KW  - Radiofrequency Radiation
 ER  - 
 
 TY  - JOUR
+AU  - Zainuddin MS
+AU  - Wei AC
+AU  - Pillai BSB
+AU  - Azman AS
+TI  - Abstract Supplement: Basic Science and Pathogenesis.
+PY  - 2026
+SP  - e000858
+AB  - <h4>Background</h4>Alzheimer's disease (AD) is a leading neurodegenerative disorder with significant global socioeconomic burden. It is characterized by progressive cognitive decline and a complex multifactorial pathology. Despite extensive research, current therapeutic options are limited. Emerging evidence suggests that oxidative stress is critical in the early pathological event preceding the classical hallmarks of AD. Targeting oxidative stress is a promising strategy for treating AD. Flavonoids are attractive due to their antioxidant, anti-inflammatory, and neuroprotective effects in AD. Dichamanetin (C29H24O6) is a rare C-benzylated flavanone that seldom occur in nature with reported antibacterial, anti-malarial, and anti-Alzheimer's properties. However, neither its antioxidative nor neuroprotective potential has been explored.<h4>Methods</h4>This study describes an in-house synthesis of dichamanetin using microwave irradiation. Dichamanetin's antioxidative properties were investigated using DPPH and FRAP assay. Additionally, dichamanetin underwent cytotoxicity screening using retinoic-acid differentiated human neuroblastoma (SH-SY5Y) cells and its neuroprotective potential was challenged using hydrogen peroxide (H2O2) as an in-vitro oxidative stress AD model.<h4>Results</h4>Dichamanetin was synthesized via microwave irradiation method, overcoming the limitations of isolation and purification from natural sources which often resulted in low yield. The improved synthesis method produced a good yield of 50% and purity of 95-97% determined via LC-MS and <sup>1</sup>H NMR analyses. It shows that dichamanetin has low antioxidative activity as shown by FRAP ability (IC50 = 140μg/mL) compared to Trolox (IC50 = 71μg/mL). Dichamanetin was non-cytotoxic to cholinergic neurons at concentrations below 3.125 μg/mL. Importantly, dichamanetin showed potential as a potent neuroprotectant in protecting the cholinergic neurons against H2O2-insult at 0.781μg/mL, eliciting the highest neuroprotective effect in 6-hour staggered co-treatment than quercetin (3.125µg/mL) and donepezil (3.125µg/mL) in-vitro.<h4>Conclusion</h4>Therefore, dichamanetin is proven to be a promising neuroprotective agent in managing AD, hence further research is warranted in elucidating the mechanisms underlying its neuroprotection in against oxidative stress in AD.
+DO  - 10.1002/alz71965_000858
+UR  - https://pubmed.ncbi.nlm.nih.gov/43137246/
+AN  - 43137246
+KW  - modele:in_vitro
+KW  - theme:stress_oxydatif
+KW  - theme:neuro_comportement_cognition
+ER  - 
+
+TY  - JOUR
 AU  - Ballardin M
 AU  - Tusa I
 AU  - Fontana N
@@ -19364,6 +19401,27 @@ KW  - modele:dosimetrie_modelisation
 KW  - Denoising
 KW  - Dual‐Energy Ct
 KW  - Triple‐material Decomposition
+ER  - 
+
+TY  - JOUR
+AU  - Nakanishi R
+AU  - Tanaka M
+AU  - Nisa BU
+AU  - Shimizu S
+AU  - Hirabayashi T
+AU  - Tanaka M
+AU  - Maeshige N
+AU  - Roy RR
+AU  - Fujino H
+TI  - Correction: Alternating current electromagnetic field exposure lessens intramyocellular lipid accumulation due to high-fat feeding via enhanced lipid metabolism in mice.
+PY  - 2026
+SP  - e0364083
+AB  - [This corrects the article DOI: 10.1371/journal.pone.0289086.].
+DO  - 10.1371/journal.pone.0364083
+UR  - https://pubmed.ncbi.nlm.nih.gov/43131200/
+AN  - 43131200
+KW  - modele:in_vivo
+KW  - theme:general
 ER  - 
 
 TY  - JOUR
@@ -32631,6 +32689,79 @@ KW  - Monosodium Urate Crystal Deposition
 ER  - 
 
 TY  - JOUR
+AU  - Cappello A
+AU  - Zaottini F
+AU  - Susi ME
+AU  - Picasso R
+AU  - Pistoia F
+AU  - Gemelli C
+AU  - Cabona C
+AU  - Hamedani M
+AU  - Boschi S
+AU  - Cittadini G
+AU  - Schenone A
+AU  - Roccatagliata L
+AU  - Martinoli C
+TI  - Opportunistic muscle biomarkers derived from dual-energy computed tomography in amyotrophic lateral sclerosis.
+PY  - 2026
+SP  - 107478
+AB  - Dual-Energy CT (DECT)-derived Fat Fraction (FF) and Skeletal muscle index (SMI) were evaluated as opportunistic biomarkers in amyotrophic lateral sclerosis (ALS). Patients with ALS who underwent chest-abdominal DECT were retrospectively enrolled. SMI and FF were quantified across upper body, lumbar, and lower limb districts. In patients with neurological evaluation within 60 days, imaging parameters were correlated with Medical Research Council (MRC) and ALSFRS-R scores (Spearman's ρ). Univariate linear regression and leave-one-out cross-validation (LOO-CV) assessed predictive performance and model robustness. Thirty-one patients (25 men; mean age 64.23 ± 14.83 years) were included, of whom 26 entered the imaging-clinical data correlation analysis. SMI showed no significant correlations with clinical scores. Lower limb FF correlated significantly with MRC total score (ρ = -0.51, p<sub>FDR</sub> = 0.01) and segmental strength (Right: ρ = -0.70, p<sub>FDR</sub> < 0.001; Left: ρ = -0.71, p<sub>FDR</sub> < 0.001). Significant inverse associations were observed between ALSFRS-R and FF in lumbar (ρ = -0.50, p<sub>FDR</sub> = 0.04), lower limb (ρ = -0.44, p = 0.049), and between global FF and ALSFRS-R gross motor sub-score (ρ = -0.43, p<sub>FDR</sub> = 0.049). All univariate regression models were significant (p range: < 0.001-0.04; R2adj range: 0.32-0.65). DECT-derived FF, unlike SMI, was associated with functional impairment in ALS, supporting its role as an opportunistic biomarker.
+DO  - 10.1016/j.nmd.2026.107478
+UR  - https://pubmed.ncbi.nlm.nih.gov/43142880/
+AN  - 43142880
+KW  - modele:non_classe
+KW  - theme:general
+KW  - Amyotrophic Lateral Sclerosis
+KW  - Muscle Atrophy
+KW  - Dual-energy Computed Tomography
+KW  - Fat-fraction
+KW  - Opportunistic-ct
+ER  - 
+
+TY  - JOUR
+AU  - Zhu Y
+AU  - Wang Z
+AU  - Liang Y
+AU  - Chen L
+AU  - Jiang J
+AU  - Chen D
+AU  - Dai Z
+AU  - Wu X
+TI  - Optimization of low-keV virtual monoenergetic imaging for computed tomography-based assessment of the superior rectal artery: a retrospective feasibility study.
+PY  - 2026
+SP  - 135
+AB  - <h4>Background</h4>Visualization of the superior rectal artery (SRA) and its small distal branches on computed tomography (CT) can be limited by their small caliber and image noise. This study aimed to compare objective and subjective image-quality parameters among different virtual monoenergetic imaging (VMI) energy levels and conventional polyenergetic images (PEIs) for CT-based assessment of the inferior mesenteric artery (IMA) and its major branches, with particular emphasis on the SRA.<h4>Methods</h4>This retrospective study enrolled 55 patients who underwent contrast-enhanced abdominal dual-energy CT (DECT). Arterial-phase VMI were reconstructed at 40 keV, 50 keV, 60 keV, 70 keV, and PEIs. CT attenuation, image noise, signal-to-noise ratio (SNR) and contrast-to-noise ratio (CNR) were evaluated in the IMA and its main branches. Subjective image quality was evaluated using a 5-point Likert scale. SRA branching patterns were descriptively assessed on the reconstruction with the most favorable overall image-quality performance; this exploratory analysis was not designed to compare branching-pattern accuracy across reconstruction levels. Comparisons were performed using Friedman tests and interobserver agreement was assessed using intraclass correlation coefficients (ICCs) and linearly weighted Cohen κ, as appropriate. A P value <0.05 was considered statistically significant.<h4>Results</h4>Objective analysis showed that SNR and CNR were highest at 40 keV, although image noise was also highest at 40 keV (all P<0.05). Among the evaluated reconstructions, 40-keV VMI received the most favorable subjective image-quality ratings. Five SRA branching configurations were descriptively observed on 40-keV VMI, with the bilateral two-branch configuration being the most common (43.64%).<h4>Conclusions</h4>Under the imaging protocol used in this study, 40-keV VMI provided the most favorable objective and subjective image-quality characteristics for CT-based assessment of the IMA and its distal branches, including the SRA. These findings support further validation of SRA-specific VMI optimization using vessel-level and reference-standard-based endpoints.
+DO  - 10.21037/tgh-2026-0162
+UR  - https://pubmed.ncbi.nlm.nih.gov/43143738/
+AN  - 43143738
+KW  - modele:non_classe
+KW  - theme:general
+KW  - Image Quality
+KW  - Computed Tomography Angiography (Cta)
+KW  - Dual-energy Computed Tomography (Dect)
+KW  - Virtual Monoenergetic Imaging (Vmi)
+KW  - Superior Rectal Artery (Sra)
+ER  - 
+
+TY  - JOUR
+AU  - Yang B
+AU  - Chen G
+AU  - Zhu M
+AU  - Xu Y
+AU  - Zhou Y
+AU  - Ye J
+TI  - The characteristics of urate crystal deposition derived from dual-energy computed tomography across different anatomical sites in patients with gout.
+PY  - 2026
+SP  - 960
+AB  - Gout is a metabolic joint disease caused by monosodium urate (MSU) crystal deposition. Dual-energy computed tomography (DECT) enables noninvasive visualization and quantification of urate deposits. This study aimed to characterize the deposition of urate crystals at different anatomical sites and their correlation with clinical indicators. The clinical data of 245 patients with gout who visited the Rheumatology and Immunology Department of Yuyao Hospital of Traditional Chinese Medicine between January 2024 and December 2025 were retrospectively analyzed. Dedicated DECT analysis software was used to perform urate crystal detection in the affected foot and ankle, knee joints, hand joints, and surrounding soft tissues that exhibited clinical symptoms of gout or were suspected to be involved. The positive rates of urate crystal deposition at different anatomical sites were statistically analyzed. The correlation between clinical symptom scores and the number and total volume of urate crystal deposits was determined. The number of uric acid crystal deposition sites, the total deposition amount, and the clinical symptom scores of patients with different blood uric acid levels were compared. DECT detected urate crystals in 115 of 215 (53.5%) foot/ankle scans, 68 of 180 (37.8%) knee scans, and 40 of 140 (28.6%) hand scans. In the foot/ankle, deposits were most frequent in the first metatarsophalangeal joint (98/115, 85.2%), followed by the ankle (75/115, 65.2%) and toe metatarsophalangeal joints (57/115, 49.6%). In the knee, the lateral collateral ligament was the predominant site (60/68, 88.2%), followed by the medial collateral ligament (50/68, 73.5%) and anterior cruciate ligament (37/68, 54.4%). In the hand, deposits were most commonly found in the wrist (32/40, 80.0%) and metacarpophalangeal joints (22/40, 55.0%). Spearman correlation analysis showed that the clinical symptom score was positively correlated with the number and total volume of urate crystal deposits (r=0.885 and r=0.892, respectively; P<0.05). There were statistically significant differences in the number of urate crystal deposits, total volume, and clinical symptom score between the different groups of uric acid values (F=506.285, F=1,382.561, and F=604.429, respectively; all P values <0.001). Pairwise comparison with the Student-Newman-Keuls (SNK) q test showed that, except for the two groups with the lowest uric acid values (<0.24 mmol/L and 0.24-0.35 mmol/L), which had no statistically significant differences in some indicators, as the blood uric acid level increased, the number of deposition sites, total volume, and clinical symptom scores increased accordingly (P<0.05). Blood uric acid levels in patients with gout are related to the detection rate of urate crystals on DECT. The clinical symptom score of the patients was positively correlated with the uric acid value, number of urate crystal deposits, and total volume. DECT can accurately characterize the crystal deposition at different anatomical sites and may thus be valuable for early diagnosis, disease assessment, and treatment plan formulation in patients with gout.
+DO  - 10.21037/qims-2026-0962
+UR  - https://pubmed.ncbi.nlm.nih.gov/43146114/
+AN  - 43146114
+KW  - modele:non_classe
+KW  - theme:general
+ER  - 
+
+TY  - JOUR
 AU  - Nascimento DM
 AU  - Santos PL
 AU  - Ribeiro-Junior MR
@@ -32744,6 +32875,25 @@ AB  - <title>Abstract</title>  <p>Automated weapon detectors treat every visible
 DO  - 10.21203/rs.3.rs-11376107/v1
 UR  - https://doi.org/10.21203/rs.3.rs-11376107/v1
 AN  - PPR1356238
+KW  - modele:non_classe
+KW  - theme:general
+ER  - 
+
+TY  - JOUR
+AU  - Hong W
+AU  - Kim J
+AU  - Nam H
+AU  - Cha H
+AU  - Kook J
+AU  - Kim H
+AU  - Shin D
+AU  - Kim M
+TI  - Single-Session Submental Contouring with a New Concave-Antenna 2.45 GHz Microwave Device: Report of Two Cases
+PY  - 2026
+AB  - <h4>Background: </h4> and Clinical Significance: Microwave energy at 2.45 GHz is an emerging option for noninvasive submental contouring. Clinical outcomes with an applicator whose antenna has a concave radiating surface, designed to localize the near field beneath the applicator, have not been reported. Case Presentation: Of five patients who received a single submental session at 100 W for 10 min (60 kJ), we retrospectively reviewed the first two to reach the 2-month visit. A man in his 50s with moderate fullness, treated with a 40-mm handpiece, improved from grade 2 to 0 on the Clinician-Reported Submental Fat Rating Scale; a man in his 20s with grade 4 fullness, treated with a 56-mm handpiece, improved to grade 2. Patient-reported grades matched, and all six co-author physicians grading coded photographs recorded at least a one-grade improvement in both patients. Submental area on standardized photographs decreased by 44.5 ± 5.5% and 48.1 ± 1.1%, while body mass index rose slightly in both. Transient erythema was the only adverse event. The device is approved in Korea for pain relief, so this use was off-label. <h4>Conclusions:</h4> A single session with a concave-antenna microwave device was followed by visible improvement in submental contour in two patients. Controlled studies with imaging and longer follow-up are needed.
+DO  - 10.20944/preprints202612.0346.v1
+UR  - https://doi.org/10.20944/preprints202612.0346.v1
+AN  - PPR1384378
 KW  - modele:non_classe
 KW  - theme:general
 ER  - 
@@ -33631,6 +33781,35 @@ AN  - 43005650
 KW  - modele:non_classe
 KW  - theme:neuro_comportement_cognition
 KW  - theme:thermique
+ER  - 
+
+TY  - JOUR
+AU  - Zhang L
+AU  - Wang Z
+AU  - Long J
+AU  - Zhang H
+AU  - Liu X
+AU  - Wang C
+AU  - Sun B
+AU  - Wu Y
+AU  - Liu Z
+AU  - Sun A
+AU  - Hu C
+AU  - Xu K
+AU  - Meng Y
+TI  - Deep learning reconstruction for triple-low carotid dual-energy computed tomography: quantitative and qualitative assessment of non-calcified plaques.
+PY  - 2026
+AB  - <h4>Introduction</h4>The study evaluated the image quality and quantitative reliability of carotid dual-energy computed tomography (DECT) under a triple-low protocol (low radiation, contrast and injection rate) using deep learning image reconstruction (DLIR) versus adaptive statistical iterative reconstruction-V (ASIR-V), with emphasis on the trade-off between noise suppression and texture preservation.<h4>Methods</h4>One hundred twenty patients were prospectively randomised to a standard-dose control group (0.5 mL/kg contrast; ASIR-V) or a triple-low experimental group (0.4 mL/kg contrast; reduced tube current). Experimental data were reconstructed using ASIR-V (Group 2), DLIR at medium strength (DLIR-M; Group 3) and DLIR at high strength (DLIR-H; Group 4). Quantitative metrics-including plaque iodine concentration (IC), contrast-to-noise ratio (CNR) and perivascular adipose tissue (PVAT) noise-were analysed for non-calcified plaques. Two radiologists assessed subjective image quality, focusing on diagnostic confidence.<h4>Results</h4>The triple-low protocol reduced the effective dose by 53.2% compared with the control (0.72 vs. 1.54 mSv; P < 0.001). Quantitatively, DLIR-H achieved the highest plaque CNR (33.90 ± 19.50) and restored plaque IC to levels comparable to the standard-dose control (P = 0.875), whereas ASIR-V significantly underestimated IC (P = 0.006). In patients with high body mass index (≥24 kg/m2), DLIR-H maintained robust image quality, while ASIR-V degraded image quality. Subjectively, however, DLIR-M yielded significantly higher diagnostic confidence scores than DLIR-H (3.31 vs. 3.09; P = 0.039), as the latter exhibited an overly smooth, 'waxy' texture.<h4>Conclusion</h4>This study showed that DLIR enables a radiation- and contrast-sparing carotid DECT protocol. A task-specific approach is recommended: DLIR-H for accurate quantitative spectral analysis and DLIR-M for routine visual interpretation to optimise diagnostic confidence.
+DO  - 10.4103/singaporemedj.smj-2026-352
+UR  - https://pubmed.ncbi.nlm.nih.gov/43142284/
+AN  - 43142284
+KW  - modele:non_classe
+KW  - theme:neuro_comportement_cognition
+KW  - Radiation dosage
+KW  - Plaque
+KW  - Dual-energy Ct
+KW  - Atherosclerotic
+KW  - Deep Learning
 ER  - 
 
 TY  - JOUR
@@ -39512,4 +39691,28 @@ KW  - theme:dosimetrie_exposition
 KW  - Microwave radiation
 KW  - Neurobiological Effects
 KW  - Brain Injury Mechanisms
+ER  - 
+
+TY  - JOUR
+AU  - Shi R
+TI  - The thermal dose axis: a hypothesis-generating perspective on the immune microenvironment of heating and non-heating surgical energies.
+PY  - 2026
+SP  - 1965148
+AB  - Energy-based surgical platforms are physically diverse, yet their immunological consequences have received little systematic attention. This mini-review organizes fifteen platforms into a heating layer (electrosurgery, ultrasonic scalpels, advanced bipolar sealers, lasers, argon plasma coagulation, radiofrequency and microwave ablation, and high-intensity focused ultrasound [HIFU]) and a non-heating layer (water-jet dissection, ultrasonic aspiration, cryoablation, irreversible electroporation [IRE], and histotripsy), examining how thermal dose, as a heuristic construct, may shape the immune microenvironment. In the surgical studies reviewed, immune impact largely paralleled the thermal injury burden: necrotic tissue releases damage-associated molecular patterns that initiate TNF-α/IL-6 cascades through TLR4/RAGE-NF-κB, prolonging inflammatory healing and delaying macrophage phenotype switching; randomized studies found higher wound-drainage cytokines with electrosurgery than ultrasonic dissection, but systemic differences were transient and did not affect hard clinical endpoints. At the ablative extreme, HIFU deposited high energy in a small focal volume, left antigen-bearing debris <i>in situ</i>, activated antigen-presenting cells and tumor-draining nodes in patients, and synergized with checkpoint blockade preclinically, although standalone effects are weak and suppressor-cell recruitment occurs. In the non-heating layer, cryoablation, IRE, and histotripsy destroy tissue without heating (a boiling histotripsy variant involves localized heating) while preserving antigen; histotripsy additionally induced immunogenic cell death with functional support in animals, whereas water-jet dissection appears minimally immunogenic in available models. For several classes, no human cytokine-level or functional immune-endpoint studies exist, only animal or histological evidence. We propose the thermal-dose axis as a hypothesis-generating perspective organizing the evidence gaps between mechanistic promise and clinical benefit; it requires prospective validation.
+DO  - 10.3389/fimmu.2026.1965148
+UR  - https://pubmed.ncbi.nlm.nih.gov/43135677/
+AN  - 43135677
+KW  - modele:revue
+KW  - theme:thermique
+KW  - modele:in_vivo
+KW  - theme:apoptose_mitochondrie
+KW  - theme:neuro_comportement_cognition
+KW  - Irreversible Electroporation
+KW  - High-intensity Focused Ultrasound
+KW  - Perioperative Immunosuppression
+KW  - Immunogenic Cell Death
+KW  - Damage-associated Molecular Patterns
+KW  - Histotripsy
+KW  - Water-jet Dissection
+KW  - Energy-based Surgical Devices
 ER  - 

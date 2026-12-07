@@ -1,6 +1,6 @@
 # in_vivo
 
-436 articles.
+437 articles.
 
 ## apoptose_mitochondrie (27)
 
@@ -78,7 +78,7 @@
 - `2012` [[2012_21996712_effects-of-electromagnetic-radiation-from-3g-mobil]] — Colak C et al.
 - `2004` [[2004_15941010_prevention-of-mobile-phone-induced-skin-tissue-cha]] — Ozguner F et al.
 
-## general (57)
+## general (58)
 
 - `2026` [[2026_41553929_effect-of-fat-thickness-on-subcutaneous-temperatur]] — Ye P et al.
 - `2026` [[2026_41786740_design-green-synthesis-and-bioevaluation-of-1-3-th]] — Alrayes AA et al.
@@ -92,6 +92,7 @@
 - `2026` [[2026_42938235_dynamic-xenon-enhanced-spectral-ct-imaging-to-eval]] — Verelst E et al.
 - `2026` [[2026_42980940_modulatory-effects-of-alpha-lipoic-acid-on-cardiac]] — Colcimen N et al.
 - `2026` [[2026_43033406_a-novel-image-domain-denoising-method-for-triple-m]] — Wu J et al.
+- `2026` [[2026_43131200_correction-alternating-current-electromagnetic-fie]] — Nakanishi R et al.
 - `2026` [[2026_PPR1215129_the-comparative-study-of-the-effect-of-low-intensi]] — Valerii Z et al.
 - `2026` [[2026_PPR1286608_a-candidate-electromagnetic-channel-for-coordinati]] — Douka K et al.
 - `2026` [[2026_PPR1330333_regional-ventilation-and-perfusion-during-flow-con]] — Bruno E et al.

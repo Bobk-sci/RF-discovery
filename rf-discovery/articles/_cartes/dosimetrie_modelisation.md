@@ -1,6 +1,6 @@
 # dosimetrie_modelisation
 
-212 articles.
+213 articles.
 
 ## apoptose_mitochondrie (3)
 
@@ -123,7 +123,7 @@
 - `2020` [[2020_32104921_design-and-dosimetric-analysis-of-an-exposure-faci]] — Schmid G et al.
 - `2012` [[2012_22268596_is-there-any-exposure-from-a-mobile-phone-in-stand]] — Mild KH et al.
 
-## general (43)
+## general (44)
 
 - `2026` [[2026_41725151_comparison-of-low-iodine-concentration-quantificat]] — Sirituenlee C et al.
 - `2026` [[2026_41812336_evaluation-of-proton-range-differences-in-photon-c]] — Lustermans D et al.
@@ -144,6 +144,7 @@
 - `2026` [[2026_42849653_citizen-science-based-mapping-of-radiofrequency-el]] — Baruah A et al.
 - `2026` [[2026_42862273_evaluation-of-iodine-detection-and-quantification]] — Titternes R et al.
 - `2026` [[2026_42867131_estimating-environmental-rf-emf-exposure-from-mobi]] — Sandoval-Diez N et al.
+- `2026` [[2026_43135697_structure-activity-relationship-and-molecular-dock]] — Jongcharoenkamol J et al.
 - `2026` [[2026_PPR1284137_photon-counting-computed-tomography-for-phantom-le]] — Boyd SK et al.
 - `2026` [[2026_PPR1349260_methyl-trosy-nmr-at-1-2-ghz-exploiting-resolution]] — Lobbia VR et al.
 - `2025` [[2025_39643257_exploring-rf-emf-levels-in-swiss-microenvironments]] — Veludo AF et al.

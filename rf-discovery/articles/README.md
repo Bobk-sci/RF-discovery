@@ -1,6 +1,6 @@
 # Bibliothèque RF
 
-**1627 articles** rangés le 2026-11-30 (publications 1960–2026).
+**1636 articles** rangés le 2026-12-07 (publications 1960–2026).
 
 Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Portal : titre, résumé et métadonnées sont recopiés tels quels, jamais reformulés ni complétés. Le PMID/DOI de chaque fiche renvoie à la source (données PubMed / Europe PMC, NLM & EMBL-EBI).
 
@@ -8,22 +8,22 @@ Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Port
 
 | Modèle | Thème | Articles |
 | --- | --- | ---: |
-| non_classe | general | 113 |
+| non_classe | general | 117 |
 | dosimetrie_modelisation | dosimetrie_exposition | 92 |
 | in_vivo | stress_oxydatif | 87 |
 | in_vivo | neuro_comportement_cognition | 78 |
 | epidemiologie | general | 66 |
-| in_vivo | general | 57 |
+| in_vivo | general | 58 |
 | epidemiologie | neurodeveloppement | 55 |
 | in_vivo | neurodeveloppement | 54 |
 | ingenierie_materiel | dosimetrie_exposition | 53 |
 | epidemiologie | neuro_comportement_cognition | 52 |
+| dosimetrie_modelisation | general | 44 |
 | revue | general | 44 |
-| dosimetrie_modelisation | general | 43 |
 | in_vitro | apoptose_mitochondrie | 40 |
-| non_classe | neuro_comportement_cognition | 39 |
+| non_classe | neuro_comportement_cognition | 40 |
 | in_vivo | reproduction | 35 |
-| in_vitro | stress_oxydatif | 32 |
+| in_vitro | stress_oxydatif | 33 |
 | epidemiologie | eeg_sommeil | 31 |
 | epidemiologie | cancer | 29 |
 | in_vivo | apoptose_mitochondrie | 27 |
@@ -45,9 +45,9 @@ Chaque fiche est un article **réel** indexé par Europe PMC, PubMed ou EMF-Port
 | revue | neurodeveloppement | 16 |
 | non_classe | stress_oxydatif | 14 |
 | revue | stress_oxydatif | 14 |
+| revue | thermique | 12 |
 | dosimetrie_modelisation | neuro_comportement_cognition | 11 |
 | in_vivo | neuroinflammation | 11 |
-| revue | thermique | 11 |
 | humain_experimental | general | 10 |
 | in_vitro | thermique | 10 |
 | non_classe | eeg_sommeil | 10 |
